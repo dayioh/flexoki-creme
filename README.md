@@ -4,6 +4,7 @@ Un thème clair pour le terminal, sur fond crème : du brun pour la structure, d
 
 Inspiré de [Flexoki](https://github.com/kepano/flexoki), de Steph Ango, avec un fond plus chaud et des couleurs ajustées pour rester lisibles sur ce fond.
 
+![zellij](images/zellij.png)
 ![k9s](images/k9s.png)
 ![vim](images/vim.png)
 ![Claude Code](images/claude-code.png)
