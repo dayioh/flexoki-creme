@@ -7,6 +7,7 @@ Inspiré de [Flexoki](https://github.com/kepano/flexoki), de Steph Ango, avec un
 ![zellij](images/zellij.png)
 ![k9s](images/k9s.png)
 ![vim](images/vim.png)
+![revdiff](images/revdiff.png)
 ![Claude Code](images/claude-code.png)
 ![opencode](images/opencode.png)
 
