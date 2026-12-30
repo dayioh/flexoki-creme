@@ -1,0 +1,7 @@
+[/]
+background-color='#f9f1da'
+foreground-color='#1f1a14'
+palette=['#1f1a14', '#98183f', '#0a6b50', '#7f6200', '#24589a', '#7b3a94', '#0f6b6e', '#dcc9a6', '#675b4a', '#98183f', '#0a6b50', '#7f6200', '#24589a', '#7b3a94', '#0f6b6e', '#f9f1da']
+use-theme-colors=false
+use-theme-transparency=false
+visible-name='flexoki-creme'

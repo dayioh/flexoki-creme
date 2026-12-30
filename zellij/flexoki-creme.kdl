@@ -1,0 +1,129 @@
+themes {
+    flexoki-creme {
+        text_unselected {
+            base "#1f1a14"
+            background "#eadcc0"
+            emphasis_0 "#0a6b50"
+            emphasis_1 "#0f6b6e"
+            emphasis_2 "#0a6b50"
+            emphasis_3 "#5e4227"
+        }
+        text_selected {
+            base "#1f1a14"
+            background "#dcc9a6"
+            emphasis_0 "#0a6b50"
+            emphasis_1 "#0f6b6e"
+            emphasis_2 "#0a6b50"
+            emphasis_3 "#5e4227"
+        }
+        ribbon_unselected {
+            base "#1f1a14"
+            background "#dcc9a6"
+            emphasis_0 "#0a6b50"
+            // La barre d'onglets s'en sert comme fond d'un onglet inactif sur deux.
+            emphasis_1 "#cfb98f"
+            emphasis_2 "#24589a"
+            emphasis_3 "#7b3a94"
+        }
+        ribbon_selected {
+            base "#f9f1da"
+            background "#5e4227"
+            emphasis_0 "#f9f1da"
+            emphasis_1 "#f9f1da"
+            emphasis_2 "#f9f1da"
+            emphasis_3 "#f9f1da"
+        }
+        table_title {
+            base "#5e4227"
+            background "#f9f1da"
+            emphasis_0 "#0a6b50"
+            emphasis_1 "#0f6b6e"
+            emphasis_2 "#0a6b50"
+            emphasis_3 "#7b3a94"
+        }
+        table_cell_unselected {
+            base "#1f1a14"
+            background "#eadcc0"
+            emphasis_0 "#0a6b50"
+            emphasis_1 "#0f6b6e"
+            emphasis_2 "#0a6b50"
+            emphasis_3 "#7b3a94"
+        }
+        table_cell_selected {
+            base "#1f1a14"
+            background "#dcc9a6"
+            emphasis_0 "#0a6b50"
+            emphasis_1 "#0f6b6e"
+            emphasis_2 "#0a6b50"
+            emphasis_3 "#7b3a94"
+        }
+        list_unselected {
+            base "#1f1a14"
+            background "#eadcc0"
+            emphasis_0 "#0a6b50"
+            emphasis_1 "#0f6b6e"
+            emphasis_2 "#0a6b50"
+            emphasis_3 "#7b3a94"
+        }
+        list_selected {
+            base "#1f1a14"
+            background "#dcc9a6"
+            emphasis_0 "#0a6b50"
+            emphasis_1 "#0f6b6e"
+            emphasis_2 "#0a6b50"
+            emphasis_3 "#7b3a94"
+        }
+        frame_unselected {
+            base "#b09a72"
+            background "#f9f1da"
+            emphasis_0 "#5e4227"
+            emphasis_1 "#5e4227"
+            emphasis_2 "#5e4227"
+            emphasis_3 "#5e4227"
+        }
+        frame_selected {
+            base "#5e4227"
+            background "#f9f1da"
+            emphasis_0 "#0a6b50"
+            emphasis_1 "#0f6b6e"
+            emphasis_2 "#7b3a94"
+            emphasis_3 "#0a6b50"
+        }
+        frame_highlight {
+            base "#0a6b50"
+            background "#f9f1da"
+            emphasis_0 "#0a6b50"
+            emphasis_1 "#0a6b50"
+            emphasis_2 "#0a6b50"
+            emphasis_3 "#0a6b50"
+        }
+        exit_code_success {
+            base "#0a6b50"
+            background "#f9f1da"
+            emphasis_0 "#0f6b6e"
+            emphasis_1 "#1f1a14"
+            emphasis_2 "#7b3a94"
+            emphasis_3 "#24589a"
+        }
+        exit_code_error {
+            base "#98183f"
+            background "#f9f1da"
+            emphasis_0 "#0a6b50"
+            emphasis_1 "#98183f"
+            emphasis_2 "#98183f"
+            emphasis_3 "#98183f"
+        }
+        multiplayer_user_colors {
+            player_1 "#7b3a94"
+            player_2 "#24589a"
+            player_3 "#0f6b6e"
+            player_4 "#b23a1c"
+            player_5 "#98183f"
+            player_6 "#0a6b50"
+            player_7 "#5e4227"
+            player_8 "#1f1a14"
+            player_9 "#dcc9a6"
+            player_10 "#b09a72"
+        }
+    }
+}

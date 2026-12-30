@@ -1,0 +1,25 @@
+# name: flexoki-creme
+# description: Flexoki clair sur fond crème, style Noyer, comme le profil du terminal
+
+chroma-style = gruvbox-light
+color-accent = #5e4227
+color-border = #b09a72
+color-normal = #1f1a14
+color-muted = #675b4a
+color-selected-fg = #f9f1da
+color-selected-bg = #5e4227
+color-annotation = #b23a1c
+color-cursor-fg = #0a6b50
+color-cursor-bg = #f9f1da
+color-add-fg = #0a6b50
+color-add-bg = #e4ebc4
+color-remove-fg = #98183f
+color-remove-bg = #f9dcd6
+color-modify-fg = #7f6200
+color-modify-bg = #f6e2a0
+color-tree-bg = #eadcc0
+color-diff-bg = #f9f1da
+color-status-fg = #1f1a14
+color-status-bg = #dcc9a6
+color-search-fg = #1f1a14
+color-search-bg = #f6e2a0

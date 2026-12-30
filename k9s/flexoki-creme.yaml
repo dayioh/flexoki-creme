@@ -1,0 +1,101 @@
+# Flexoki clair sur fond crème, style Noyer, comme le profil du terminal.
+# Rôles : brun pour la structure, émeraude pour les touches, bleu pour ce qui tourne, orange pour ce qui attend.
+k9s:
+  body:
+    fgColor: "#1f1a14"
+    bgColor: "#f9f1da"
+    logoColor: "#5e4227"
+  prompt:
+    fgColor: "#1f1a14"
+    bgColor: "#f9f1da"
+    suggestColor: "#675b4a"
+  info:
+    fgColor: "#5e4227"
+    sectionColor: "#1f1a14"
+  help:
+    fgColor: "#1f1a14"
+    bgColor: "#f9f1da"
+    sectionColor: "#5e4227"
+    keyColor: "#0a6b50"
+    numKeyColor: "#7b3a94"
+  dialog:
+    fgColor: "#1f1a14"
+    bgColor: "#eadcc0"
+    buttonFgColor: "#1f1a14"
+    buttonBgColor: "#dcc9a6"
+    buttonFocusFgColor: "#f9f1da"
+    buttonFocusBgColor: "#5e4227"
+    labelFgColor: "#5e4227"
+    fieldFgColor: "#1f1a14"
+  frame:
+    border:
+      fgColor: "#b09a72"
+      focusColor: "#5e4227"
+    menu:
+      fgColor: "#1f1a14"
+      # k9s estompe les libellés du menu par défaut (dim).
+      fgStyle: normal
+      keyColor: "#0a6b50"
+      numKeyColor: "#7b3a94"
+    crumbs:
+      fgColor: "#1f1a14"
+      bgColor: "#eadcc0"
+      activeColor: "#cfb98f"
+    status:
+      newColor: "#24589a"
+      modifyColor: "#a34700"
+      addColor: "#0a6b50"
+      pendingColor: "#a34700"
+      errorColor: "#98183f"
+      highlightColor: "#0f6b6e"
+      killColor: "#7b3a94"
+      completedColor: "#566270"
+    # Couleurs des messages (« Viewing v1/pods… »), lues seulement par un k9s qui contient la PR derailed/k9s#4538.
+    flash:
+      infoColor: "#5e4227"
+      warnColor: "#a34700"
+      errorColor: "#98183f"
+    title:
+      fgColor: "#1f1a14"
+      bgColor: "#f9f1da"
+      highlightColor: "#0a6b50"
+      counterColor: "#24589a"
+      filterColor: "#0a6b50"
+  views:
+    charts:
+      bgColor: "#f9f1da"
+      defaultDialColors:
+        - "#0a6b50"
+        - "#98183f"
+      defaultChartColors:
+        - "#0a6b50"
+        - "#98183f"
+    table:
+      fgColor: "#1f1a14"
+      bgColor: "#f9f1da"
+      cursorFgColor: "#f9f1da"
+      cursorBgColor: "#5e4227"
+      markColor: "#7b3a94"
+      header:
+        fgColor: "#1f1a14"
+        bgColor: "#f9f1da"
+        sorterColor: "#0a6b50"
+        selectedSortColumnColor: "#0a6b50"
+    xray:
+      fgColor: "#1f1a14"
+      bgColor: "#f9f1da"
+      cursorColor: "#dcc9a6"
+      graphicColor: "#5e4227"
+      showIcons: false
+    yaml:
+      keyColor: "#24589a"
+      colonColor: "#675b4a"
+      valueColor: "#1f1a14"
+    logs:
+      fgColor: "#1f1a14"
+      bgColor: "#f9f1da"
+      indicator:
+        fgColor: "#1f1a14"
+        bgColor: "#eadcc0"
+        toggleOnColor: "#0a6b50"
+        toggleOffColor: "#675b4a"
