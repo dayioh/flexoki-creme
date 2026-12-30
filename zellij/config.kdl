@@ -1,0 +1,5 @@
+// Le thème est lu dans ~/.config/zellij/themes/flexoki-creme.kdl.
+theme "flexoki-creme"
+
+// À garder si la police du terminal n'a pas les flèches Powerline : les séparateurs sont retirés.
+simplified_ui true

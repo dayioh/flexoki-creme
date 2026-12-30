@@ -35,6 +35,21 @@ Inspiré de [Flexoki](https://github.com/kepano/flexoki), de Steph Ango, avec un
 
 Les commandes se lancent depuis la racine du dépôt.
 
+Chaque outil a deux fichiers : le thème, à copier tel quel, et la configuration qui l'active. Celle-ci ne contient que les lignes utiles au thème : ajoute-les à ta propre configuration au lieu de la remplacer.
+
+| Outil        | Lignes à reprendre        | À ajouter dans                |
+|--------------|---------------------------|-------------------------------|
+| zellij       | zellij/config.kdl         | ~/.config/zellij/config.kdl   |
+| vim          | vim/vimrc                 | ~/.vimrc                      |
+| k9s          | k9s/config.yaml           | ~/.config/k9s/config.yaml     |
+| revdiff      | revdiff/config            | ~/.config/revdiff/config      |
+| Claude Code  | claude-code/settings.json | ~/.claude/settings.json       |
+| opencode     | opencode/tui.json         | ~/.config/opencode/tui.json   |
+| bat          | bat/config                | ~/.config/bat/config          |
+| delta        | delta/gitconfig           | ~/.gitconfig                  |
+| glab         | glab/config.yml           | ~/.config/glab-cli/config.yml |
+| ls           | bash/bashrc               | ~/.bashrc                     |
+
 ### GNOME Terminal
 
 Le script ajoute un profil, à choisir ensuite dans les préférences.
@@ -50,12 +65,6 @@ mkdir -p ~/.config/zellij/themes
 cp zellij/flexoki-creme.kdl ~/.config/zellij/themes/
 ```
 
-Puis, dans ~/.config/zellij/config.kdl :
-
-```kdl
-theme "flexoki-creme"
-```
-
 ### vim
 
 ```bash
@@ -63,26 +72,11 @@ mkdir -p ~/.vim/colors
 cp vim/colors/flexoki-creme.vim ~/.vim/colors/
 ```
 
-Puis, dans ~/.vimrc :
-
-```vim
-set termguicolors
-colorscheme flexoki-creme
-```
-
 ### k9s
 
 ```bash
 mkdir -p ~/.config/k9s/skins
 cp k9s/flexoki-creme.yaml ~/.config/k9s/skins/
-```
-
-Puis, dans ~/.config/k9s/config.yaml :
-
-```yaml
-k9s:
-  ui:
-    skin: flexoki-creme
 ```
 
 La section flash règle la couleur des messages du bas de l'écran. Elle n'a d'effet qu'avec un k9s qui contient la [PR 4538](https://github.com/derailed/k9s/pull/4538).
@@ -94,12 +88,6 @@ mkdir -p ~/.config/revdiff/themes
 cp revdiff/flexoki-creme ~/.config/revdiff/themes/
 ```
 
-Puis, dans ~/.config/revdiff/config :
-
-```ini
-theme = flexoki-creme
-```
-
 ### Claude Code
 
 ```bash
@@ -107,7 +95,7 @@ mkdir -p ~/.claude/themes
 cp claude-code/flexoki-creme.json ~/.claude/themes/
 ```
 
-Le thème se choisit ensuite avec la commande /theme.
+Le thème peut aussi se choisir avec la commande /theme.
 
 ### opencode
 
@@ -116,18 +104,14 @@ mkdir -p ~/.config/opencode/themes
 cp opencode/flexoki-creme.json ~/.config/opencode/themes/
 ```
 
-Le thème se choisit ensuite avec la commande /theme.
+Le thème peut aussi se choisir avec la commande /theme.
 
-### ls, bat et delta
+### ls, bat, delta et glab
 
-Ces outils reprennent la palette du terminal. Le fichier dircolors remplace les fonds colorés de ls, peu lisibles sur un fond clair.
+bat et delta reprennent la palette du terminal, et glab passe en rendu clair : leurs lignes de configuration suffisent. Pour ls, le fichier dircolors remplace les fonds colorés, peu lisibles sur un fond clair.
 
 ```bash
 cp dircolors/flexoki-creme.dircolors ~/.dircolors
-mkdir -p ~/.config/bat
-echo '--theme="ansi"' >> ~/.config/bat/config
-git config --global delta.light true
-git config --global delta.syntax-theme ansi
 ```
 
 ## Licence

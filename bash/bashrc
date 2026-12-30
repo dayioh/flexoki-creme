@@ -1,0 +1,5 @@
+# Charge les couleurs de ls depuis ~/.dircolors. Le ~/.bashrc d'Ubuntu et de Debian le fait déjà.
+if [ -r ~/.dircolors ]; then
+  eval "$(dircolors -b ~/.dircolors)"
+  alias ls="ls --color=auto"
+fi

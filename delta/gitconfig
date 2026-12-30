@@ -1,0 +1,4 @@
+# Le thème ansi reprend la palette du terminal.
+[delta]
+	light = true
+	syntax-theme = ansi

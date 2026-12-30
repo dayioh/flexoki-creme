@@ -1,0 +1,6 @@
+" Vim ne charge plus ses réglages par défaut dès qu'un vimrc existe, donc on les reprend ici.
+source $VIMRUNTIME/defaults.vim
+
+" Le thème est dans ~/.vim/colors/flexoki-creme.vim et s'écrit en couleurs réelles.
+set termguicolors
+colorscheme flexoki-creme

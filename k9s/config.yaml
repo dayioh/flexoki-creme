@@ -1,0 +1,4 @@
+# Le skin est lu dans ~/.config/k9s/skins/flexoki-creme.yaml.
+k9s:
+  ui:
+    skin: flexoki-creme
