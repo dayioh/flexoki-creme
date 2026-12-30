@@ -41,6 +41,7 @@ hi ErrorMsg     guifg=#f9f1da guibg=#98183f gui=NONE cterm=NONE
 " Syntaxe
 hi Comment      guifg=#675b4a guibg=NONE    gui=NONE cterm=NONE
 hi Constant     guifg=#0f6b6e guibg=NONE    gui=NONE cterm=NONE
+hi Number       guifg=#b23a1c guibg=NONE    gui=NONE cterm=NONE
 hi String       guifg=#0a6b50 guibg=NONE    gui=NONE cterm=NONE
 hi Identifier   guifg=#24589a guibg=NONE    gui=NONE cterm=NONE
 hi Statement    guifg=#7b3a94 guibg=NONE    gui=NONE cterm=NONE

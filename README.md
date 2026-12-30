@@ -22,7 +22,7 @@ Inspiré de [Flexoki](https://github.com/kepano/flexoki), de Steph Ango, avec un
 | Encre         | #1f1a14 | texte                                      |
 | Gris          | #675b4a | texte secondaire, commentaires             |
 | Émeraude      | #0a6b50 | touches, réussites, chaînes de caractères  |
-| Brique        | #b23a1c | fichiers et code cités                     |
+| Brique        | #b23a1c | fichiers et code cités, nombres            |
 | Cramoisi      | #98183f | erreurs                                    |
 | Ocre          | #7f6200 | alertes, types                             |
 | Bleu          | #24589a | liens, dossiers, ce qui tourne             |
